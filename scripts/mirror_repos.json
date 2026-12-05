@@ -100,6 +100,7 @@
     "hanafubuki-ext-portable-downloader",
     "hanafubuki-ext-llama-cpp",
     "hanafubuki-ext-deepseek-harness",
-    "hanafubuki-launcher"
+    "hanafubuki-launcher",
+    "Omokage"
   ]
 }
