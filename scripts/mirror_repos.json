@@ -101,6 +101,8 @@
     "hanafubuki-ext-llama-cpp",
     "hanafubuki-ext-deepseek-harness",
     "hanafubuki-launcher",
-    "Omokage"
+    "Omokage",
+    "sd-webui-tagger",
+    "comfyui-tagger"
   ]
 }
