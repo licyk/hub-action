@@ -103,6 +103,9 @@
     "hanafubuki-launcher",
     "Omokage",
     "sd-webui-tagger",
-    "comfyui-tagger"
+    "comfyui-tagger",
+    "hanafubuki-ext-performance-monitor",
+    "hanafubuki-ext-desktop-pet",
+    "hanafubuki-ext-hoshimi"
   ]
 }
